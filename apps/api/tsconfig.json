@@ -1,0 +1,11 @@
+{
+  "extends": "../../packages/shared-config/tsconfig.node.json",
+  "compilerOptions": {
+    "strict": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "outDir": "dist",
+    "incremental": true
+  },
+  "include": ["src", "prisma.config.ts"]
+}

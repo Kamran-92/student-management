@@ -1,0 +1,35 @@
+{
+  "name": "educational-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Educational Platform monorepo: Expo mobile, NestJS API, FastAPI AI service",
+  "packageManager": "pnpm@12.31.0",
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=9"
+  },
+  "scripts": {
+    "dev:mobile": "pnpm --filter @educational-platform/mobile start",
+    "dev:api": "pnpm --filter @educational-platform/api start:dev",
+    "dev:ai": "node scripts/dev-ai.mjs",
+    "setup:ai": "node scripts/setup-ai.mjs",
+    "build": "pnpm build:packages && pnpm --filter @educational-platform/api build",
+    "typecheck": "pnpm build:packages && pnpm -r --if-present typecheck",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "db:generate": "pnpm --filter @educational-platform/api db:generate",
+    "db:validate": "pnpm --filter @educational-platform/api db:validate",
+    "db:migrate": "pnpm --filter @educational-platform/api db:migrate",
+    "db:studio": "pnpm --filter @educational-platform/api db:studio",
+    "build:packages": "pnpm --filter @educational-platform/shared-types --filter @educational-platform/shared-config build"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.77.0"
+  }
+}

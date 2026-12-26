@@ -1,0 +1,11 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// No application models yet — the schema is intentionally empty until
+// the database design step. Connection URL lives in prisma.config.ts.

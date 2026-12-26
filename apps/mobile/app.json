@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Educational Platform",
+    "slug": "educational-platform",
+    "version": "0.1.0",
+    "scheme": "educational-platform",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": ["expo-router", "expo-notifications"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.educationalplatform.app"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
